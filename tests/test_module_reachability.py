@@ -198,7 +198,7 @@ class TestSingleSourceOfWorkflow:
 
     def test_docs_mentioning_template_mark_it_removed(self) -> None:
         """文档里若提到该模板，必须同时说明已删除，不能当现状。"""
-        for rel in ("README.md", "HANDOVER.md"):
+        for rel in ("README.md", "docs/archive/HANDOVER.md"):
             text = (ROOT / rel).read_text(encoding="utf-8")
             for line in text.splitlines():
                 if "ci-workflow-template" not in line:
